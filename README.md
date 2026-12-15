@@ -1,50 +1,48 @@
-# 🎈 Streamlit + LLM Examples App
+# 💬 Cameroon Data Assistant - AI Chatbot
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/streamlit/llm-examples?quickstart=1)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white) ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-Starter examples for building LLM apps with Streamlit.
+A bilingual (English / French) AI chatbot that helps NGO staff, small businesses, students and analysts in Cameroon work with data.
 
-## Overview of the App
+> **Business question:** How can people without a data team get quick, reliable help with indicators, Python, SQL and Power BI, in the language they work in?
 
-This app showcases a growing collection of LLM minimum working examples.
+---
 
-Current examples include:
+## What It Does
 
-- Chatbot
-- File Q&A
-- Chat with Internet search
-- LangChain Quickstart
-- LangChain PromptTemplate
-- Chat with user feedback
+- Answers in the language you write in: English or French.
+- Explains indicators used in Cameroon: food prices, food consumption scores, mobile money, microfinance PAR30 and crop yields.
+- Suggests Python, SQL and Power BI (DAX) solutions and explains results in plain language.
+- Uses XAF for money and says when it is unsure instead of guessing.
 
-## Demo App
+## My Customizations
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://llm-examples.streamlit.app/)
+| Change | Why |
+|--------|-----|
+| Data-assistant system prompt for Cameroon | Focused, consistent answers about local data work |
+| Bilingual welcome, caption and input box | Cameroon is officially bilingual |
+| System prompt kept out of the chat history | Users see only the conversation |
+| `MODEL` setting at the top of the file | Switch model in one line |
+| Sidebar links to my source code and data projects | Connects the app to my portfolio |
 
-### Get an OpenAI API key
+## Run It Locally
 
-You can get your own OpenAI API key by following the following instructions:
-
-1. Go to https://platform.openai.com/account/api-keys.
-2. Click on the `+ Create new secret key` button.
-3. Next, enter an identifier name (optional) and click on the `Create secret key` button.
-
-### Enter the OpenAI API key in Streamlit Community Cloud
-
-To set the OpenAI API key as an environment variable in Streamlit apps, do the following:
-
-1. At the lower right corner, click on `< Manage app` then click on the vertical "..." followed by clicking on `Settings`.
-2. This brings the **App settings**, next click on the `Secrets` tab and paste the API key into the text box as follows:
-
-```sh
-OPENAI_API_KEY='xxxxxxxxxx'
-```
-
-## Run it locally
-
-```sh
-virtualenv .venv
-source .venv/bin/activate
+```bash
+git clone https://github.com/TERRA237/cameroon-data-assistant-chatbot.git
+cd cameroon-data-assistant-chatbot
 pip install -r requirements.txt
 streamlit run Chatbot.py
 ```
+
+Paste your OpenAI API key in the sidebar. The key is used only for your session and is never stored in the repository.
+
+The `pages/` folder keeps the original examples: chat with files, chat with web search, LangChain quickstart, prompt templates and user feedback.
+
+## Credits
+
+Built on [streamlit/llm-examples](https://github.com/streamlit/llm-examples) by Streamlit, used under the Apache-2.0 licence. See `LICENSE`.
+
+## Author
+
+**Mbur Terence L.** - Data Analyst / Data Scientist | Python, Power BI, SQL | Applied AI & Automation
+[GitHub @TERRA237](https://github.com/TERRA237) · [LinkedIn](https://www.linkedin.com/in/mbur-terence-lufung/)
